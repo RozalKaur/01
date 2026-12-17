@@ -1,0 +1,261 @@
+:root{
+  --plum:#2B1522;
+  --berry:#9B1C4B;
+  --blush:#FBEAEE;
+  --lilac:#EADFF0;
+  --ink:#3A2A33;
+  --white:#fff;
+}
+body{
+  font-family:'Jost',sans-serif;
+  color:var(--ink);
+  line-height:1.65;
+  background:#fff
+}
+h1,h2,h3,h4,.brand{
+  font-family:'Bodoni Moda',serif;color:var(--plum);
+  line-height:1.15
+}
+a{
+  color:var(--berry)
+}
+:focus-visible{
+  outline:3px solid var(--berry);
+  outline-offset:3px
+}
+
+/* Navbar*/
+.site-nav{
+  background:#fff;
+  border-bottom:1px solid #eadde3
+}
+.brand{
+  font-size:1.7rem;
+  font-weight:700;
+  text-decoration:none;
+  color:var(--plum)
+}
+.site-nav .nav-link{
+  color:var(--ink);
+  font-weight:500;
+  padding:.4rem .9rem
+}
+.site-nav .nav-link:hover{
+  color:var(--berry)
+}
+
+/* Buttons */
+.btn-berry{
+  background:var(--berry);
+  color:#fff;
+  border:2px solid var(--berry);
+  border-radius:0;
+  padding:.8rem 2rem;
+  font-weight:500
+}
+.btn-berry:hover{
+  background:var(--plum);
+  border-color:var(--plum);
+  color:#fff
+}
+.btn-line{
+  background:transparent;
+  color:var(--plum);
+  border:2px solid var(--plum);
+  border-radius:0;
+  padding:.8rem 2rem;
+  font-weight:500
+}
+.btn-line:hover{
+  background:var(--plum);
+  color:#fff
+}
+
+/* Hero */
+.hero{
+  background:var(--blush);
+  padding:5rem 0 4rem
+}
+.hero h1{
+  font-size:clamp(2.6rem,6vw,4.6rem);
+  font-weight:700
+}
+.hero h1 em{
+  font-weight:500
+}
+.hero p.lead{
+  max-width:34rem;
+  font-weight:300;
+  font-size:1.2rem
+}
+.hero-img{
+  width:100%;
+  height:460px;
+  object-fit:cover;
+  object-position:center 30%;
+  display:block
+}
+
+/* Shade strip */
+.shades{
+  display:flex;
+  flex-wrap:wrap
+}
+.shades div{
+  flex:1 1 12.5%;
+  min-width:80px;
+  height:90px;
+  display:flex;
+  align-items:flex-end;
+  padding:.5rem;
+  color:#fff;
+  font-size:.8rem;
+  font-weight:500
+}
+
+/* Sections */
+section{padding:5rem 0}
+.section-title{
+  font-size:clamp(2rem,4vw,2.8rem);
+  font-weight:700;
+  margin-bottom:.75rem
+}
+.section-sub{
+  max-width:38rem;
+  font-weight:300;
+  font-size:1.1rem;
+  margin:0 auto 3rem}
+
+/* Categories */
+.cat{
+  background-size:cover;
+  background-position:center;
+  display:block;
+  text-decoration:none;
+  color:#fff;
+  padding:2.2rem 1.6rem;
+  min-height:210px;
+  position:relative
+}
+.cat h3{
+  color:#fff;
+  font-size:1.7rem
+}
+.cat span{
+  font-weight:300
+}
+.cat:hover{
+  filter:brightness(1.08);
+  color:#fff
+}
+
+/* Products */
+.product{
+  border:1px solid #eadde3;
+  height:100%;
+  background:#fff
+}
+.product .visual{
+  height:260px;
+  overflow:hidden;
+  background:#f3e4e9
+}
+.product .visual img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block
+}
+.product .body{
+  padding:1.4rem
+}
+.product h3{
+  font-size:1.25rem;
+  margin-bottom:.2rem
+}
+.price{
+  font-weight:500;
+  color:var(--berry)
+}
+.tag{
+  font-size:.82rem;
+  background:var(--lilac);
+  color:var(--plum);
+  padding:.15rem .6rem;
+  display:inline-block;
+  margin-bottom:.6rem
+}
+
+/* Promise band */
+.promise{
+  background:var(--plum);
+  color:#f3e6ec
+}
+.promise h2,.promise h3{
+  color:#fff
+}
+.promise .item{
+  border-left:3px solid var(--berry);
+  padding-left:1.2rem
+}
+.promise p{
+  font-weight:300;
+  margin:0
+}
+
+/* Quotes */
+.quote{
+  background:var(--lilac);
+  padding:2rem;
+  height:100%
+}
+.quote p{
+  font-family:'Bodoni Moda',serif;
+  font-style:italic;
+  font-size:1.15rem;
+  color:var(--plum)
+}
+.quote footer{
+  font-weight:500;
+  font-size:.95rem
+}
+
+/* Newsletter + footer */
+.news{
+  background:var(--blush)
+}
+.news .form-control{
+  border-radius:0;
+  border:2px solid var(--plum);
+  padding:.8rem 1rem
+}
+footer.site-footer{
+  background:#1c0e16;
+  color:#cdb9c3;
+  padding:3.5rem 0 2rem
+}
+.site-footer h4{
+  color:#fff;
+  font-size:1.05rem;
+  font-family:'Jost',sans-serif;
+  font-weight:500
+}
+.site-footer a{
+  color:#cdb9c3;
+  text-decoration:none
+}
+.site-footer a:hover{
+  color:#fff;
+  text-decoration:underline
+}
+.site-footer ul{
+  list-style:none;
+  padding:0;
+  margin:0
+}
+.site-footer li{
+  margin-bottom:.4rem
+}
+@media (max-width:576px){
+  .hero-img{height:320px}
+}
